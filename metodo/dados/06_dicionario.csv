@@ -1,0 +1,137 @@
+﻿tema_id;tema;termo_regex;versao
+violencia;Violência contra mulheres;feminic[ií]di\w*;v1
+violencia;Violência contra mulheres;viol[eê]ncia (?:contra (?:a |as )?mulher\w*|dom[eé]stica|de g[eê]nero|sexual|intrafamiliar);v1
+violencia;Violência contra mulheres;violencia (?:contra (?:la |las )?mujer\w*|de g[eé]nero|intrafamiliar|sexual|dom[eé]stica);v1
+violencia;Violência contra mulheres;maria da penha;v1
+violencia;Violência contra mulheres;medidas? protetivas?;v1
+violencia;Violência contra mulheres;medidas? de protecci[oó]n;v1
+violencia;Violência contra mulheres;agressor\w*;v1
+violencia;Violência contra mulheres;agresor\w*;v1
+violencia;Violência contra mulheres;casas? da mulher;v1
+violencia;Violência contra mulheres;casas? refugio;v1
+violencia;Violência contra mulheres;salas? lil[aá]s;v1
+violencia;Violência contra mulheres;estupr\w*;v1
+violencia;Violência contra mulheres;acoso;v1
+violencia;Violência contra mulheres;ass[eé]dio;v1
+violencia;Violência contra mulheres;ley 1257;v1
+violencia;Violência contra mulheres;mulher\w* v[ií]timas?;v2
+violencia;Violência contra mulheres;mujer\w* v[ií]ctimas?;v2
+violencia;Violência contra mulheres;v[ií]timas? de viol[eê]ncia;v2
+violencia;Violência contra mulheres;v[ií]ctimas? de violencia;v2
+violencia;Violência contra mulheres;violencias? basadas? en g[eé]nero;v2
+violencia;Violência contra mulheres;casas? (?:por la dignidad )?de las mujeres;v2
+violencia;Violência contra mulheres;(?:atente|atentem?|crimes?|delitos?) contra (?:as |las )?(?:mulher\w*|mujer\w*);v2
+trabalho;Trabalho e renda das mulheres;igualdade salarial;v1
+trabalho;Trabalho e renda das mulheres;sal[aá]rio igual;v1
+trabalho;Trabalho e renda das mulheres;brecha salarial;v1
+trabalho;Trabalho e renda das mulheres;igualdad salarial;v1
+trabalho;Trabalho e renda das mulheres;autonom[ií]a econ[oóô]mica;v2
+trabalho;Trabalho e renda das mulheres;empreendedoras?;v1
+trabalho;Trabalho e renda das mulheres;emprendedoras?;v1
+trabalho;Trabalho e renda das mulheres;(cr[eé]dito|emprego|empleo|renda|trabalho|trabajo|formaliza\w*)\W+(\w+\W+){0,4}(para |de |das |de las )?(mulher\w*|mujer\w*);v1
+trabalho;Trabalho e renda das mulheres;(?:emprendimientos?|empreendimentos?|emprendimiento) femenin\w*;v2
+trabalho;Trabalho e renda das mulheres;(?:empreendedorismo|emprendimiento|emprendedurismo) femenin\w*;v2
+trabalho;Trabalho e renda das mulheres;capacita[cç][aã]o feminina;v2
+trabalho;Trabalho e renda das mulheres;fondo mujer\w*;v2
+trabalho;Trabalho e renda das mulheres;(?:mercado|mundo) (?:de|do) trabalho\W+(?:\w+\W+){0,8}mulher\w*;v2
+trabalho;Trabalho e renda das mulheres;mulher\w*\W+(?:\w+\W+){0,8}(?:mercado|mundo) (?:de|do) trabalho;v2
+cuidado;Cuidado, maternidade e primeira infância;creches?;v1
+cuidado;Cuidado, maternidade e primeira infância;cuidador\w*;v1
+cuidado;Cuidado, maternidade e primeira infância;sistema (nacional )?de cuidado\w*;v1
+cuidado;Cuidado, maternidade e primeira infância;pol[ií]tica (nacional )?de cuidado\w*;v1
+cuidado;Cuidado, maternidade e primeira infância;economia do cuidado;v1
+cuidado;Cuidado, maternidade e primeira infância;econom[ií]a del cuidado;v1
+cuidado;Cuidado, maternidade e primeira infância;licen[cç]a[- ]?(maternidade|paternidade|parental);v1
+cuidado;Cuidado, maternidade e primeira infância;licencia (de )?(maternidad|paternidad|parental);v1
+cuidado;Cuidado, maternidade e primeira infância;primeira inf[aâ]ncia;v1
+cuidado;Cuidado, maternidade e primeira infância;primera infancia;v1
+cuidado;Cuidado, maternidade e primeira infância;salas? cuna;v1
+cuidado;Cuidado, maternidade e primeira infância;cuna m[aá]s;v1
+cuidado;Cuidado, maternidade e primeira infância;wawa wasi;v1
+cuidado;Cuidado, maternidade e primeira infância;madres? cabeza de familia;v1
+cuidado;Cuidado, maternidade e primeira infância;m[aã]es? solo\w*;v1
+cuidado;Cuidado, maternidade e primeira infância;madres? solteras?;v1
+cuidado;Cuidado, maternidade e primeira infância;cuidotecas?;v2
+cuidado;Cuidado, maternidade e primeira infância;redes? nacional de cuidado;v2
+cuidado;Cuidado, maternidade e primeira infância;licen[cç]as? (?:de )?(?:maternidade|paternidade|parenta\w*);v2
+cuidado;Cuidado, maternidade e primeira infância;licencias? (?:de )?(?:maternidad|paternidad|parental\w*);v2
+cuidado;Cuidado, maternidade e primeira infância;subsidios? (?:\w+ )?de maternidad;v2
+saude;Saúde e direitos sexuais e reprodutivos;aborto;v1
+saude;Saúde e direitos sexuais e reprodutivos;interrupci[oó]n voluntaria;v1
+saude;Saúde e direitos sexuais e reprodutivos;contracep\w*;v1
+saude;Saúde e direitos sexuais e reprodutivos;anticoncep\w*;v1
+saude;Saúde e direitos sexuais e reprodutivos;sa[uú]de da mulher;v1
+saude;Saúde e direitos sexuais e reprodutivos;salud (de la mujer|materna);v1
+saude;Saúde e direitos sexuais e reprodutivos;sa[uú]de materna;v1
+saude;Saúde e direitos sexuais e reprodutivos;gestantes?;v1
+saude;Saúde e direitos sexuais e reprodutivos;mortalidade materna;v1
+saude;Saúde e direitos sexuais e reprodutivos;mortalidad materna;v1
+saude;Saúde e direitos sexuais e reprodutivos;dignidade menstrual;v1
+saude;Saúde e direitos sexuais e reprodutivos;menstrua\w*;v1
+saude;Saúde e direitos sexuais e reprodutivos;salud sexual y reproductiva;v1
+saude;Saúde e direitos sexuais e reprodutivos;sa[uú]de sexual e reprodutiva;v1
+saude;Saúde e direitos sexuais e reprodutivos;embarazo adolescente;v1
+saude;Saúde e direitos sexuais e reprodutivos;gravidez na adolesc[eê]ncia;v1
+saude;Saúde e direitos sexuais e reprodutivos;pr[eé]-natal;v1
+saude;Saúde e direitos sexuais e reprodutivos;prenatal;v1
+saude;Saúde e direitos sexuais e reprodutivos;menopausa;v2
+saude;Saúde e direitos sexuais e reprodutivos;menopausia;v2
+saude;Saúde e direitos sexuais e reprodutivos;interrupci[oó]n del embarazo;v2
+saude;Saúde e direitos sexuais e reprodutivos;derechos sexuales y reproductivos;v2
+saude;Saúde e direitos sexuais e reprodutivos;direitos sexuais e reprodutivos;v2
+saude;Saúde e direitos sexuais e reprodutivos;salud sexual;v2
+saude;Saúde e direitos sexuais e reprodutivos;c[aâá]ncer (?:de mama|de colo|do colo|de cuello|cervical|de [uú]tero);v2
+saude;Saúde e direitos sexuais e reprodutivos;mulher\w* com c[aâ]ncer;v2
+politica;Mulheres na política e no poder;paridade;v1
+politica;Mulheres na política e no poder;paridad;v1
+politica;Mulheres na política e no poder;alternancia;v1
+politica;Mulheres na política e no poder;cremallera;v1
+politica;Mulheres na política e no poder;cotas? (de g[eê]nero|para mulheres|femininas?);v1
+politica;Mulheres na política e no poder;cuotas? (de g[eé]nero|para mujeres);v1
+politica;Mulheres na política e no poder;candidaturas? femininas?;v1
+politica;Mulheres na política e no poder;viol[eê]ncia pol[ií]tica;v1
+politica;Mulheres na política e no poder;violencia pol[ií]tica;v1
+politica;Mulheres na política e no poder;mulheres na pol[ií]tica;v1
+politica;Mulheres na política e no poder;mujeres en (la )?pol[ií]tica;v1
+politica;Mulheres na política e no poder;participa[cç][aã]o pol[ií]tica (das |de )?mulher\w*;v1
+politica;Mulheres na política e no poder;participaci[oó]n pol[ií]tica de (las )?mujer\w*;v1
+politica;Mulheres na política e no poder;representaci[oó]n pol[ií]tica\W+(?:\w+\W+){0,8}mujer\w*;v2
+politica;Mulheres na política e no poder;(?:cargos directivos|espacios de poder|cargos de decisi[oó]n)\W+(?:\w+\W+){0,10}mujer\w*;v2
+lgbt;Diversidade sexual e de gênero (LGBTQIA+);lgbt\w*;v1
+lgbt;Diversidade sexual e de gênero (LGBTQIA+);transexua\w*;v1
+lgbt;Diversidade sexual e de gênero (LGBTQIA+);transg[eê]ner\w*;v1
+lgbt;Diversidade sexual e de gênero (LGBTQIA+);travesti\w*;v1
+lgbt;Diversidade sexual e de gênero (LGBTQIA+);orienta[cç][aã]o sexual;v1
+lgbt;Diversidade sexual e de gênero (LGBTQIA+);orientaci[oó]n sexual;v1
+lgbt;Diversidade sexual e de gênero (LGBTQIA+);identidade de g[eê]nero;v1
+lgbt;Diversidade sexual e de gênero (LGBTQIA+);identidad de g[eé]nero;v1
+lgbt;Diversidade sexual e de gênero (LGBTQIA+);homofobia;v1
+lgbt;Diversidade sexual e de gênero (LGBTQIA+);lgbtfobia;v1
+lgbt;Diversidade sexual e de gênero (LGBTQIA+);transfobia;v1
+lgbt;Diversidade sexual e de gênero (LGBTQIA+);terapias? de convers[aã]o;v1
+lgbt;Diversidade sexual e de gênero (LGBTQIA+);terapias? de conversi[oó]n;v1
+lgbt;Diversidade sexual e de gênero (LGBTQIA+);casamento igualit[aá]rio;v1
+lgbt;Diversidade sexual e de gênero (LGBTQIA+);matrimonio igualitario;v1
+lgbt;Diversidade sexual e de gênero (LGBTQIA+);sexo biol[oó]gico;v1
+lgbt;Diversidade sexual e de gênero (LGBTQIA+);sexo de nascimento;v1
+lgbt;Diversidade sexual e de gênero (LGBTQIA+);(?:pessoas|personas|mujeres|mulheres|poblaci[oó]n|popula[cç][aã]o) trans\b;v1
+lgbt;Diversidade sexual e de gênero (LGBTQIA+);lgtb\w*;v2
+lgbt;Diversidade sexual e de gênero (LGBTQIA+);sexo feminino de nascimento;v2
+lgbt;Diversidade sexual e de gênero (LGBTQIA+);categoria feminina;v2
+escola;Gênero na educação;educa[cç][aã]o sexual;v1
+escola;Gênero na educação;educaci[oó]n sexual(?: integral)?;v1
+escola;Gênero na educação;\besi\b;v1
+escola;Gênero na educação;ideologia de g[eê]nero;v1
+escola;Gênero na educação;ideolog[ií]a de g[eé]nero;v1
+escola;Gênero na educação;g[eê]nero nas escolas;v1
+escola;Gênero na educação;igualdade de g[eê]nero na educa\w*;v1
+escola;Gênero na educação;enfoque de g[eé]nero en (?:la )?educaci[oó]n;v1
+escola;Gênero na educação;educaci[oó]n (?:antirracista|anti ?patriarcal|en salud sexual);v2
+escola;Gênero na educação;materiales con enfoque de g[eé]nero;v2
+escola;Gênero na educação;brecha entre hombres y mujeres en (?:matem|ciencia);v2
+interseccional;Mulheres negras, indígenas, rurais e com deficiência;(?:mulher\w*|mujer\w*)\s+(?:\S+\s+){0,3}(?:negra\w*|afro\w*|ind[ií]gena\w*|rura\w*|do campo|del campo|campesina\w*|quilombola\w*|com defici[eê]ncia|con discapacidad|ribeirinha\w*|amaz[oô]nica\w*);v1
+interseccional;Mulheres negras, indígenas, rurais e com deficiência;(?:negra\w*|afro\w*|ind[ií]gena\w*|rura\w*|do campo|del campo|campesina\w*|quilombola\w*|com defici[eê]ncia|con discapacidad|ribeirinha\w*|amaz[oô]nica\w*)\s+(?:\S+\s+){0,3}(?:mulher\w*|mujer\w*);v1
+interseccional;Mulheres negras, indígenas, rurais e com deficiência;agricultoras?;v1
+interseccional;Mulheres negras, indígenas, rurais e com deficiência;trabalhadoras rurais;v1
+interseccional;Mulheres negras, indígenas, rurais e com deficiência;esterilizaciones forzadas;v1
+interseccional;Mulheres negras, indígenas, rurais e com deficiência;lideresas? (?:sociales|ind[ií]genas|afro\w*);v1
