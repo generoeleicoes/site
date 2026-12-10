@@ -10,6 +10,7 @@
 <meta name="description" content="Compare o que foi prometido nas eleições de 2026 no Brasil, na Colômbia e no Peru. Fontes abertas, contexto regional e uma base para acompanhar as políticas públicas.">
 <meta property="og:title" content="Gênero e eleições na América do Sul · Promessas e acompanhamento">
 <meta property="og:description" content="As eleições passaram. Compare compromissos de gênero, confira as fontes e acompanhe o que vem depois.">
+<script>document.documentElement.classList.add("boot")</script>
 <meta name="theme-color" content="#FAF7F3">
 <script>try{if(localStorage.getItem("ge-theme")==="dark")document.documentElement.dataset.theme="dark"}catch(e){}document.documentElement.classList.add("js-anim")</script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -717,13 +718,46 @@ footer li b{color:#E8DDEB;font-weight:700}
 .ft-bottom{display:flex;justify-content:space-between;align-items:center;gap:12px 24px;flex-wrap:wrap;margin-top:32px;padding-top:18px;border-top:1px solid rgba(255,255,255,.1);font-size:12.5px;color:#9d92a6}
 .ft-bottom a{border:0;white-space:nowrap}
 @media (max-width:760px){.ft-grid{grid-template-columns:1fr}}
+/* ---------- menu sanduíche (celular) e bandeiras sem encolher ---------- */
+.menu-btn{display:none;flex:none;width:44px;height:44px;border-radius:12px;border:1.5px solid var(--line);color:var(--ink);background:var(--card);cursor:pointer;flex-direction:column;align-items:center;justify-content:center;gap:4px;padding:0}
+.menu-btn span{display:block;width:20px;height:2px;background:currentColor;border-radius:2px;transition:transform .2s,opacity .2s}
+.menu-btn[aria-expanded=true] span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.menu-btn[aria-expanded=true] span:nth-child(2){opacity:0}
+.menu-btn[aria-expanded=true] span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+.menu-btn:focus-visible{outline:2px solid var(--plum);outline-offset:2px}
+.tab svg,.topic svg{flex:none;width:18px;height:auto;min-width:18px}
+.tab{flex:none}
+@media (max-width:760px){
+  .bar .wrap{position:relative;flex-wrap:nowrap;gap:8px;height:auto;min-height:60px;padding-top:8px;padding-bottom:8px}
+  .bar .logo{font-size:18px;min-width:0;white-space:nowrap}
+  .bar .bar-tools{margin-left:auto;gap:6px}
+  .menu-btn{display:inline-flex;width:40px;height:40px}
+  .bar nav{display:none;position:absolute;top:100%;left:0;right:0;margin:0;flex-direction:column;gap:2px;background:#2C1B35;overflow:visible;z-index:40;padding:10px 16px 16px;box-shadow:0 12px 24px rgba(0,0,0,.25);border-top:1px solid rgba(255,255,255,.1)}
+  .bar.menu-open nav{display:flex}
+  .bar nav a{min-height:48px;display:flex;align-items:center;font-size:17px;padding:10px 14px;border-radius:12px}
+  .bar nav a.on{background:#6B2D5C}
+  .bar nav{-webkit-mask-image:none;mask-image:none}
+  .bar nav a.navx{background:#6B2D5C;color:#fff}
+}
+/* sem animação de cores no carregamento: o tema e o idioma salvos são aplicados depois da primeira pintura */
+html.boot *,html.boot *::before,html.boot *::after{transition:none!important}
+/* a página só aparece quando fonte e conteúdo estão prontos (evita a tela provisória ao abrir) */
+html.boot{background:#FAF7F3}
+html.boot[data-theme=dark]{background:#17121B}
+html.boot body{visibility:hidden}
+/* faixa de números no celular: sem pontos soltos, "fontes abertas" em linha própria */
+@media (max-width:760px){
+  .facts-strip{display:grid;grid-template-columns:repeat(3,auto);justify-content:start;align-items:baseline;gap:6px 22px}
+  .facts-strip i{display:none}
+  .facts-strip span:last-child{grid-column:1/-1;padding-top:8px;border-top:1px solid var(--line);font-size:14px}
+}
 </style>
 </head>
 <body>
 <noscript><div class="nojs">Este site precisa de JavaScript. Abra o arquivo no Chrome, Edge, Firefox ou Safari.</div></noscript>
 <header class="bar"><div class="wrap">
   <a class="logo" href="#top">GÊNERO <b>&</b> ELEIÇÕES</a>
-  <nav aria-label="Seções">
+  <nav aria-label="Seções" id="mainNav">
     <a href="#mapa" data-nav>Mapa</a>
     <a href="#teste" data-nav>Teste às cegas</a>
     <a href="#arena" data-nav>Propostas</a>
@@ -736,6 +770,7 @@ footer li b{color:#E8DDEB;font-weight:700}
   <div class="bar-tools">
     <div class="lang" role="group" aria-label="Idioma"><button type="button" data-lang="pt" aria-pressed="true" title="Português">PT</button><button type="button" data-lang="es" aria-pressed="false" title="Español">ES</button><button type="button" data-lang="en" aria-pressed="false" title="English">EN</button></div>
     <button type="button" class="theme-tg" id="themeTg" aria-pressed="false" aria-label="Ativar modo escuro" title="Modo escuro"><svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="currentColor"/></svg><svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2" fill="currentColor"/><g stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></g></svg></button>
+    <button type="button" class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mainNav" aria-label="Abrir menu"><span></span><span></span><span></span></button>
   </div>
 </div></header>
 
@@ -992,7 +1027,7 @@ $('.entry-buttons').addEventListener('click',e=>{const b=e.target.closest('[data
 
 /* ---------- arena ---------- */
 function renderControls(){
-  $('#tabs').innerHTML=SCOPES.map(s=>`<button class="tab" role="tab" aria-selected="${s.id===S.m}" data-m="${s.id}">${['BR','CO','PE'].includes(s.id)?flagSVG(s.id,15):''}${esc(s.lab)}</button>`).join('');
+  $('#tabs').innerHTML=SCOPES.map(s=>`<button class="tab" role="tab" aria-selected="${s.id===S.m}" data-m="${s.id}">${['BR','CO','PE'].includes(s.id)?flagSVG(s.id,18):''}${esc(s.lab)}</button>`).join('');
   $('#topics').innerHTML=AREAS.map(a=>`<button class="topic" role="tab" aria-selected="${a.id===S.a}" data-a="${a.id}"><span class="e">${a.icone}</span>${esc(a.curto||a.nome)}</button>`).join('');
 }
 function propHTML(c,pr,k){
@@ -1521,5 +1556,17 @@ armReveal();setTimeout(()=>$$('.rv:not(.rv-in)').forEach(el=>{const r=el.getBoun
 if(deep)setTimeout(()=>$('#arena').scrollIntoView(),60);
 updateNavActive();
 </script>
+<script>
+/* menu sanduíche */
+(()=>{const b=document.getElementById('menuBtn'),h=document.querySelector('header.bar');if(!b||!h)return;
+ const set=o=>{h.classList.toggle('menu-open',o);b.setAttribute('aria-expanded',o);b.setAttribute('aria-label',o?'Fechar menu':'Abrir menu')};
+ b.addEventListener('click',()=>{const o=!h.classList.contains('menu-open');set(o);if(o)h.querySelector('nav a').focus()});
+ h.querySelectorAll('nav a').forEach(a=>a.addEventListener('click',()=>set(false)));
+ document.addEventListener('keydown',e=>{if(e.key==='Escape'&&h.classList.contains('menu-open')){set(false);b.focus()}});
+ matchMedia('(min-width:761px)').addEventListener('change',e=>{if(e.matches)set(false)});})();
+</script>
+<script>(()=>{let done=false;const show=()=>{if(done)return;done=true;requestAnimationFrame(()=>document.documentElement.classList.remove("boot"))};
+(document.fonts&&document.fonts.ready?Promise.race([document.fonts.ready,new Promise(r=>setTimeout(r,1500))]):Promise.resolve()).then(show);
+setTimeout(show,3000);})();</script>
 </body>
 </html>
